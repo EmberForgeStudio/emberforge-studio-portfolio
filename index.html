@@ -1,0 +1,86 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EmberForge Studio's display type portfolio. Explore Vellessaire Serif, Petalboogie and Voxarclade in use and try them with your own words.">
+  <meta name="theme-color" content="#191817">
+  <title>EmberForge Studio — Display Type Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/glyph-data.js"></script>
+  <script defer src="specimen.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="opening">
+    <div class="wrap header">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true">✦</span> EmberForge <span>Studio</span></a>
+      <nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#specimen">Type tester</a><a href="#studio">Studio</a></nav>
+    </div>
+  </header>
+  <main id="main">
+  <div class="opening">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Typeface design portfolio</p>
+        <h1 id="hero-title">Display type <br>with character.</h1>
+        <p class="hero-body">Three typefaces for editorial layouts, packaging, brand identities and digital interfaces.</p>
+        <a class="button" href="#collection">Explore the collection</a>
+      </div>
+      <div class="triptych" aria-label="Three typeface covers">
+        <a href="#vellessaire"><img src="assets/vellessaire-cover.webp" alt="Vellessaire Serif"><span>Luxury serif</span></a>
+        <a href="#petalboogie"><img src="assets/petalboogie-cover.webp" alt="Petalboogie"><span>Retro display</span></a>
+        <a href="#voxarclade"><img src="assets/voxarclade-cover.webp" alt="Voxarclade"><span>Technology display</span></a>
+      </div>
+    </section>
+  </div>
+  <section id="collection" class="wrap collection" aria-labelledby="collection-title">
+    <div class="section-title"><h2 id="collection-title">The collection</h2><p>Three single-style display families with English, Turkish and Polish language support.</p></div>
+    <div class="portfolio-group" data-product-type="typefaces">
+    <article id="vellessaire" class="face serif">
+      <div class="face-copy"><p class="eyebrow">High-contrast serif</p><h3>Vellessaire Serif</h3><p>Fine hairlines and bracketed terminals give this display serif its contrast. A sweeping Q and open counters add detail to fragrance packaging, fashion identities and editorial titles.</p><p class="features">365 encoded characters · Latin Extended-A · OpenType kerning and mark positioning</p><a class="test-face" href="#specimen" data-face="vellessaire">Try Vellessaire Serif</a></div>
+      <div class="work"><figure><img src="assets/vellessaire-application.webp" alt="Atelier Verre fragrance packaging concept with Vellessaire Serif set on an ivory label" loading="lazy"><figcaption>Fragrance packaging</figcaption></figure><figure><img src="assets/vellessaire-detail.webp" alt="The Quiet Issue editorial cover concept with an understated serif headline" loading="lazy"><figcaption>Editorial cover</figcaption></figure></div>
+    </article>
+    <article id="petalboogie" class="face retro">
+      <div class="face-copy"><p class="eyebrow">Rounded retro display</p><h3>Petalboogie</h3><p>Full curves, soft terminals and arching capitals give Petalboogie its 1970s rhythm. Its shapes work at poster scale and carry through to drink labels, stickers and apparel.</p><p class="features">366 encoded characters · Alternate A and a · Standard fi ligature</p><a class="test-face" href="#specimen" data-face="petalboogie">Try Petalboogie</a></div>
+      <div class="work"><figure><img src="assets/petalboogie-application.webp" alt="Two Peach Fizz soda can concepts using Petalboogie" loading="lazy"><figcaption>Drink packaging</figcaption></figure><figure><img src="assets/petalboogie-detail.webp" alt="A set of three round, warm-colored sticker concepts with playful lettering" loading="lazy"><figcaption>Sticker set</figcaption></figure></div>
+    </article>
+    <article id="voxarclade" class="face tech">
+      <div class="face-copy"><p class="eyebrow">Angular technology display</p><h3>Voxarclade</h3><p>Chamfered rounds and flat terminals give Voxarclade a crisp silhouette. A slashed zero and distinct I, l and 1 help separate similar characters in game titles, interface labels and readouts.</p><p class="features">365 encoded characters · Tabular figures · OpenType kerning and mark positioning</p><a class="test-face" href="#specimen" data-face="voxarclade">Try Voxarclade</a></div>
+      <div class="work"><figure><img src="assets/voxarclade-application.webp" alt="Night Relay game title screen concept in Voxarclade" loading="lazy"><figcaption>Game title screen</figcaption></figure><figure><img src="assets/voxarclade-detail.webp" alt="Sector 09 flight telemetry HUD concept showing distinctive letters and figures" loading="lazy"><figcaption>Flight telemetry interface</figcaption></figure></div>
+    </article>
+    </div>
+  </section>
+  <section class="tester-section" id="specimen" aria-labelledby="specimen-title">
+    <div class="wrap tester-inner">
+      <div class="section-title"><h2 id="specimen-title">Type tester</h2><p>Set a headline in your own words, or start with a language sample.</p></div>
+      <div class="tester">
+        <div class="controls">
+          <div class="field"><label for="family">Typeface</label><select id="family"><option value="vellessaire">Vellessaire Serif</option><option value="petalboogie">Petalboogie</option><option value="voxarclade">Voxarclade</option></select></div>
+          <div class="field slider"><label for="size">Size <output id="size-value" for="size">56 px</output></label><input id="size" type="range" min="24" max="104" value="56"></div>
+          <div class="presets" role="group" aria-label="Language samples"><button type="button" data-sample="en" aria-pressed="false">English</button><button type="button" data-sample="tr" aria-pressed="false">Turkish</button><button type="button" data-sample="pl" aria-pressed="false">Polish</button></div>
+        </div>
+        <div class="entry"><label for="sample">Your text</label><textarea id="sample" rows="2" maxlength="160" spellcheck="false" aria-describedby="preview-note">The art of quiet distinction.</textarea></div>
+        <div class="artboard" id="artboard" data-face="vellessaire">
+          <canvas id="preview" role="img" aria-label="Vellessaire Serif specimen"></canvas>
+          <p id="fallback">The art of quiet distinction.</p>
+        </div>
+        <p id="preview-status" class="status" role="status"></p>
+        <p id="preview-note" class="preview-note">The tester uses raster glyphs for English, Turkish and Polish. Spacing is approximate. OpenType alternates, ligatures and kerning are best evaluated in the installable fonts.</p>
+        <noscript><p>Enable JavaScript to try your own text. The collection above shows each typeface in use.</p></noscript>
+      </div>
+    </div>
+  </section>
+  <section id="studio" class="wrap studio" aria-labelledby="studio-title">
+    <div><p class="eyebrow">Studio &amp; process</p><h2 id="studio-title">EmberForge Studio</h2></div>
+    <div><p class="studio-lead">A display type project for print, packaging and screens.</p><p>AI assisted the initial glyph-path and code drafting. The typefaces were refined and built locally in FontForge, then checked for character coverage, contours and spacing with fontTools, Chromium and Windows text rendering.</p><p>Every application image is a concept study typeset with the actual font. The examples demonstrate possible uses for the collection.</p></div>
+  </section>
+  </main>
+  <footer class="footer"><div class="wrap"><a class="brand" href="#top"><span class="mark" aria-hidden="true">✦</span> EmberForge Studio</a><nav aria-label="Footer navigation"><a href="https://payhip.com/EmberForgeStudio">Payhip store</a><a href="#top">Back to top</a></nav></div></footer>
+</body>
+</html>
+
+
+
